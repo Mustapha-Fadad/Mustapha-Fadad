@@ -12,14 +12,17 @@ Final-year engineering student at the Mohammed VI International Academy of Civil
 
 ## 🚀 Selected projects
 
-| Project | What I built | Technologies |
+| Project | Work and scope | Technologies |
 | :--- | :--- | :--- |
+| [VeriClaim — AXA HackShield 2026](https://github.com/ismailzoukenissas/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/tree/BRANCH_AIAC24) | **Team AIAC24 project:** local multimodal motor-insurance claim triage with evidence-grounded decisions, explainable fraud-risk scoring and human-review routing. | Python, PyTorch, EfficientNet-B0, scikit-learn, Pydantic, Streamlit |
 | [Customer Churn Prediction API](https://github.com/Mustapha-Fadad/Churn_prediction__api) | An end-to-end telecom churn pipeline with feature engineering, model comparison, decision-threshold analysis and an inference API. | Python, scikit-learn, XGBoost, FastAPI, Docker |
 | [Deep Reinforcement Learning Trading Agent](https://github.com/Mustapha-Fadad/rl_trading_agent) | A research environment comparing DQN and PPO against market and rule-based baselines, with multi-seed walk-forward evaluation and paper execution. | PyTorch, Pandas, NumPy, Streamlit, Alpaca |
 | [Real-time Hand Gesture Recognition](https://github.com/Mustapha-Fadad/Sign-Language-Interpreter-using-Deep-Learning) | A webcam-based custom gesture classifier using 21 hand landmarks, a trained Random Forest and live inference. | MediaPipe, OpenCV, scikit-learn |
 | [AI Community Manager](https://github.com/Mustapha-Fadad/webscraping-ia) | A multi-source data collection and analysis workflow for keyword intelligence, recommendations and AI-assisted content generation. | Python, web scraping, NLP, SQLite |
 
 ### 📊 Research and engineering highlights
+
+- **VeriClaim (AIAC24 team):** validated evidence across four modalities, TF-IDF policy-clause retrieval, a deterministic evidence-only arbiter and a fine-tuned vehicle-damage vision model. Reported held-out synthetic test-v2 results: 77.1% correct decision and route, 94.9% automatic-decision precision (37/39), and 100% valid citations; 59.4% of cases went to human review. These are prototype evaluation results, not production insurance performance.
 
 - **Churn modeling:** 7,043 customer records; compared Random Forest and XGBoost, engineered tenure and revenue features, and packaged inference behind a FastAPI endpoint. Reported ROC-AUC around 0.83. The current F1 threshold was selected using the test set, so an independent post-tuning estimate is still needed.
 - **Reinforcement learning:** evaluated two agents over 10 chronological AAPL walk-forward folds with three seeds per fold. Compared returns, drawdown and Sharpe ratio against baselines; neither RL agent consistently outperformed buy-and-hold.
