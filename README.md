@@ -14,7 +14,7 @@ Final-year engineering student at the Mohammed VI International Academy of Civil
 
 | Project | Work and scope | Technologies |
 | :--- | :--- | :--- |
-| [VeriClaim — AXA HackShield 2026](https://github.com/ismailzoukenissas/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/tree/BRANCH_AIAC24) | **Team AIAC24 project:** local multimodal motor-insurance claim triage with evidence-grounded decisions, explainable fraud-risk scoring and human-review routing. | Python, PyTorch, EfficientNet-B0, scikit-learn, Pydantic, Streamlit |
+| [VeriClaim — AXA HackShield 2026](https://github.com/Mustapha-Fadad/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/tree/BRANCH_AIAC24) | **Team AIAC24 project:** local multimodal motor-insurance claim triage with evidence-grounded decisions, explainable fraud-risk scoring and human-review routing. | Python, PyTorch, EfficientNet-B0, scikit-learn, Pydantic, Streamlit |
 | [Customer Churn Prediction API](https://github.com/Mustapha-Fadad/Churn_prediction__api) | An end-to-end telecom churn pipeline with feature engineering, model comparison, decision-threshold analysis and an inference API. | Python, scikit-learn, XGBoost, FastAPI, Docker |
 | [Deep Reinforcement Learning Trading Agent](https://github.com/Mustapha-Fadad/rl_trading_agent) | A research environment comparing DQN and PPO against market and rule-based baselines, with multi-seed walk-forward evaluation and paper execution. | PyTorch, Pandas, NumPy, Streamlit, Alpaca |
 | [Real-time Hand Gesture Recognition](https://github.com/Mustapha-Fadad/Sign-Language-Interpreter-using-Deep-Learning) | A webcam-based custom gesture classifier using 21 hand landmarks, a trained Random Forest and live inference. | MediaPipe, OpenCV, scikit-learn |
