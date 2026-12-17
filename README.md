@@ -4,7 +4,7 @@
 
 Final-year engineering student at the Mohammed VI International Academy of Civil Aviation (AIAC), Casablanca, Morocco. I build machine learning and data systems that connect experimentation, measurable evaluation, and practical deployment.
 
-[LinkedIn](https://www.linkedin.com/in/mustapha-fadad-b885b2283) · [Repositories](https://github.com/Mustapha-Fadad?tab=repositories)
+[Portfolio website](https://mustapha-fadad.github.io/) · [LinkedIn](https://www.linkedin.com/in/mustapha-fadad-b885b2283) · [Repositories](https://github.com/Mustapha-Fadad?tab=repositories)
 
 > Open to 2027 final-year engineering internships (PFE) in Data Science, Machine Learning Engineering, Applied AI and MLOps.
 
